@@ -1,0 +1,1 @@
+Graph is a non-linear data structure, that consists of vertices and edges, represented as G(v, e).

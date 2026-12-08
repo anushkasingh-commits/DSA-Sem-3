@@ -1729,9 +1729,59 @@
 // }
 
 // ----------------------------------------------------------------------------
-// 2248B
+// 474B
 
+// #include <bits/stdc++.h>
+// using namespace std;
 
+// int main() {
+//     int n;
+//     cin >> n;
+//     vector<int> piles(n);
+//     for (int i = 0; i < n; i++) {
+//         cin >> piles[i];
+//     }
+//     int m;
+//     cin >> m;
+//     vector<int> worms(m);
+//     for (int i = 0; i < m; i++) {
+//         cin >> worms[i];
+//     }
+//     vector<int> prefix(n);
+//     prefix[0] = piles[0];
+//     for (int i = 1; i < n; i++) {
+//         prefix[i] = piles[i] + prefix[i-1];
+//     }
+//     for (int i = 0; i < m; i++) {
+//         int lb = lower_bound(prefix.begin(), prefix.end(), worms[i])- prefix.begin();
+//         cout << lb+1 << endl;
+//     }
+//     return 0;
+// }
+
+// ----------------------------------------------------------------------------
+// 4C
+
+// #include <bits/stdc++.h>
+// using namespace std;
+
+// int main() {
+//     int n;
+//     cin >> n;
+//     map<string, int> db;
+//     while(n--) {
+//         string s;
+//         cin >> s;
+//         if (db.find(s)!=db.end()){
+//             db[s]++;
+//             cout << s << db[s] << "\n";
+//         } else if (db.find(s)==db.end()) {
+//             db[s]=0;
+//             cout << "OK\n";
+//         }
+//     }
+//     return 0;
+// }
 
 // ----------------------------------------------------------------------------
 // 

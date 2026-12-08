@@ -1,7 +1,7 @@
 #include <bits/stdc++.h>
 using namespace std;
 int main () {
-    // [=] captures all the loval variables by values.
+    // [=] captures all the local variables by values.
     {
         int n = 9;
         int a = 1;
